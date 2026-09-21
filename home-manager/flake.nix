@@ -28,6 +28,7 @@
     homeConfigurations = {
       "sak@gentoomachine" = home-manager.lib.homeManagerConfiguration (mkHome "x86_64-linux");
       "sak@gentoo-so-cute" = home-manager.lib.homeManagerConfiguration (mkHome "x86_64-linux");
+      "sak@cachyos-x8664" = home-manager.lib.homeManagerConfiguration (mkHome "x86_64-linux");
     };
   };
 }
