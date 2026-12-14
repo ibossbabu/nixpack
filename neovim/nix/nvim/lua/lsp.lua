@@ -1,4 +1,4 @@
-vim.lsp.enable({ "lua_ls", "clangd", "nil_ls", "rust_analyzer", "hls" })
+vim.lsp.enable({ "lua_ls", "clangd", "nil_ls", "rust_analyzer", "hls", "texlab" })
 vim.lsp.config('*', { root_markers = { '.git' } })
 -- LSP Setup
 vim.api.nvim_create_autocmd('LspAttach', {

@@ -31,6 +31,7 @@
         p.make
         p.rust
         p.haskell
+        p.latex
       ]);
     haskell-indent = buildVimPlugin inputs.haskell-indent "haskell-indent";
   in
@@ -51,6 +52,7 @@
       (opt nvim-surround)
       (opt nvim-autopairs)
       (opt nvim-lint) #new
+      (start vimtex) #for Latex
       #(opt fzf-lua)
       (opt oil-nvim)
       (start haskell-indent)
@@ -66,6 +68,9 @@
     lua-language-server
     nil
     alejandra
+    texliveFull
+    zathura #PDF_VIEWER
+    texlab #Latex_LSP
   ];
 in {
   myNeovim = mkNeovim {

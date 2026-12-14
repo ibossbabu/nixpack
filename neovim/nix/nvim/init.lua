@@ -22,6 +22,7 @@ require("lze").load {
   { import = "plugins/oil" },
   { import = "plugins/theme" },
   { import = "plugins/lint" },
+  { import = "plugins/vimtex" },
 }
 --vim.lsp.enable({ "lua-ls", "nixd" })
 vim.api.nvim_create_autocmd("VimEnter", {
