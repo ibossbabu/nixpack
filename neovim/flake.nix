@@ -4,6 +4,10 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     #neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
+    haskell-indent = {
+      url = "github:itchyny/vim-haskell-indent";
+      flake = false;
+    };
   };
 
   outputs = inputs @ {

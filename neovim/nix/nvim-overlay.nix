@@ -30,7 +30,9 @@
         p.nix
         p.make
         p.rust
+        p.haskell
       ]);
+    haskell-indent = buildVimPlugin inputs.haskell-indent "haskell-indent";
   in
     with vimPlugins; [
       # It's technically possible to provide lua configuration for
@@ -51,6 +53,7 @@
       (opt nvim-lint) #new
       #(opt fzf-lua)
       (opt oil-nvim)
+      (start haskell-indent)
       #(opt catppuccin-nvim)
       #(opt mellow-nvim)
       (opt base16-nvim)

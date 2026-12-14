@@ -4,6 +4,7 @@ return {
     require('lint').linters_by_ft = {
       c = { 'clangtidy' },
       rust = { 'clippy' },
+      haskell = { 'hlint' },
     }
 
     local lint_augroup = vim.api.nvim_create_augroup("lint", { clear = true })

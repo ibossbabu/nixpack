@@ -1,12 +1,28 @@
 {
   "nodes": {
+    "haskell-indent": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1789746139,
+        "narHash": "sha256-5ym0TG6btZ5kOITv+o362LiCr77iMTgMa5zaxCfNms8=",
+        "owner": "itchyny",
+        "repo": "vim-haskell-indent",
+        "rev": "47d3e88aff898b360e6f8872394631847c0b4adc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "itchyny",
+        "repo": "vim-haskell-indent",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1789844176,
-        "narHash": "sha256-COQmpo4lFIzMgUjr3ntDpjH0NwrCnf7N0uhR+6WPGP8=",
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "79b35bf0bda5cd110f856aa5b5b2c5ba4460dbf5",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
@@ -18,6 +34,7 @@
     },
     "root": {
       "inputs": {
+        "haskell-indent": "haskell-indent",
         "nixpkgs": "nixpkgs"
       }
     }
