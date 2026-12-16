@@ -74,6 +74,7 @@
   ];
 in {
   myNeovim = mkNeovim {
+    appName = "nyanovim";
     inherit plugins extraPackages;
   };
 }

@@ -62,10 +62,10 @@
     in {
       default = {
         type = "app";
-        program = "${pkgs.myNeovim}/bin/nvim";
+        program = "${pkgs.myNeovim}/bin/nyanovim";
         meta = {
           description = "Custom Neovim by Ibossbabu";
-          mainProgram = "nvim";
+          mainProgram = "nyanovim";
         };
       };
     });

@@ -63,9 +63,8 @@ with lib;
         end
       end
       cleanupRuntime()
-
-      local home = os.getenv("HOME")
-      local local_config = home .. "/.config/nvim"
+      
+      local local_config = vim.fn.stdpath("config")
       local immutable_config = "${immutableconf}"
 
       local function is_nonempty_dir(path)
