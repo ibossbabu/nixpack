@@ -23,6 +23,8 @@ require("lze").load {
   { import = "plugins/theme" },
   { import = "plugins/lint" },
   { import = "plugins/vimtex" },
+  { import = "plugins/fzf-lua" },
+  { import = "plugins/parrot" },
 }
 --vim.lsp.enable({ "lua-ls", "nixd" })
 vim.api.nvim_create_autocmd("VimEnter", {

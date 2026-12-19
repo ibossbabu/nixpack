@@ -53,8 +53,9 @@
       (opt nvim-autopairs)
       (opt nvim-lint) #new
       (start vimtex) #for Latex
-      #(opt fzf-lua)
+      (opt fzf-lua)
       (opt oil-nvim)
+      (opt parrot-nvim)
       (start haskell-indent)
       #(opt catppuccin-nvim)
       #(opt mellow-nvim)
@@ -71,6 +72,9 @@
     texliveFull
     zathura #PDF_VIEWER
     texlab #Latex_LSP
+    ripgrep
+    fd
+    curl
   ];
 in {
   myNeovim = mkNeovim {
